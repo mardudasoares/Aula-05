@@ -1,0 +1,29 @@
+body{
+    width: 100%;
+    display: flex;
+}
+
+
+
+.box{
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+}
+
+/*quando for maior que 600px deixar em coluna e com espaçamento de 20px*/
+
+@media (max-width: 600px){
+    body{
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/*quando for no max 400px a caixa do meio tem q sumir*/
+
+@media (max-width: 400px){
+  .godgod{
+        display: none;
+   }
+}
